@@ -16,17 +16,17 @@
 
 # Week 3 / 07.10.2019 - 14.10.2019  
 
-**Task:** Refinement of requirements specification, started creating mockups   
-**Duration:** 3 hours
-**Type of Work:** Requirements, Mockups    
+**Task:** Refinement of requirements specification, started creating mockups    
+**Duration:** 3 hours    
+**Type of Work:** Requirements, Mockups      
 
 ----------------------------------------
 
 # Week 4 / 15.10.2019 - 21.10.2019  
 
-**Task:** Mockup design continued, started UML design (classes)
-**Duration:** 6 hours
-**Type of Work:** Mockups, UML design    
+**Task:** Mockup design continued, started UML design (classes)   
+**Duration:** 6 hours   
+**Type of Work:** Mockups, UML design         
 
 ----------------------------------------
 
