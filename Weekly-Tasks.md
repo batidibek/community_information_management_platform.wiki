@@ -89,7 +89,7 @@
 # Week 12 / 10.12.2019 - 16.12.2019  
 
 **Task:** User authentication and Wiki Data tag features added   
-**Duration:** 12 hours 
+**Duration:** 12 hours  
 **Type of Work:** development        
 
 ----------------------------------------
