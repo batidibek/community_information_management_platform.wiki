@@ -94,7 +94,7 @@
 
 ----------------------------------------
 
-# Week 12 / 17.12.2019 - 23.12.2019    
+# Week 13 / 17.12.2019 - 23.12.2019    
 
 **Task:** Advanced search feature added, website front-end developed, location field added    
 **Duration:** 14 hours  
