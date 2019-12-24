@@ -97,7 +97,7 @@ Title: _text_
 
 Custom fields:    
 - Name: _text_  
-- Data Type: _text, date, number, geolocation, image, video, audio, URI, email, color, country, city, countdown, temperature, precipitation, year, hyperlink_   
+- Data Type: _text, date, number, geolocation, image, video, audio, time_   
 - Necessity: _Required_ or _Optional_   
 
 Semantic tags:
