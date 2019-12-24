@@ -56,41 +56,47 @@
 
 # Week 8 / 12.11.2019 - 18.11.2019  
 
-**Task:**   
-**Duration:**  
-**Type of Work:**     
+**Task:** Created community view, new post and edit post pages; generic post creation, edit and delete functions wtitten     
+**Duration:** 12 hours    
+**Type of Work:** development      
 
 ----------------------------------------
 
 # Week 9 / 19.11.2019 - 25.11.2019  
 
-**Task:**   
-**Duration:**  
-**Type of Work:**     
+**Task:** Created new data type, edit data type, new post, edit post pages; data type create, edit and delete functions written   
+**Duration:** 16 hours   
+**Type of Work:** development      
 
 ----------------------------------------
 
 # Week 10 / 26.11.2019 - 02.12.2019  
 
-**Task:**   
-**Duration:**  
-**Type of Work:**     
+**Task:** Enumerated field added to data types, create post and edit post pages and functions revised, UML diagrams revised   
+**Duration:** 10 hours     
+**Type of Work:** development, design      
 
 ----------------------------------------
 
 # Week 11 / 03.12.2019 - 09.12.2019  
 
-**Task:**   
-**Duration:**  
-**Type of Work:**     
+**Task:** Edit data type page and function revised based on changes on data type creation(enumeration); image, video and audio fields added        
+**Duration:** 12 hours          
+**Type of Work:** development      
 
 ----------------------------------------
 
 # Week 12 / 10.12.2019 - 16.12.2019  
 
-**Task:**   
-**Duration:**  
-**Type of Work:**     
+**Task:** User authentication and Wiki Data tag features added   
+**Duration:** 12 hours 
+**Type of Work:** development        
 
 ----------------------------------------
+
+# Week 12 / 17.12.2019 - 23.12.2019    
+
+**Task:** Advanced search feature added, website front-end developed, location field added    
+**Duration:** 14 hours  
+**Type of Work:** development    
 
